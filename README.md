@@ -31,3 +31,13 @@ Esse problema é amplamente utilizado para ensinar conceitos de algoritmos, recu
 ## Equipe
 
 Projeto desenvolvido pelos alunos da disciplina **Desenvolvimento e Artefato Tecnológico** da **Universidade Federal Rural do Rio de Janeiro (UFRRJ)**.
+
+## Etapa 2 — melhorias
+
+- Tutorial interativo com dois discos, separado das partidas registradas.
+- Interface com destaque de seleção, métricas e mensagens.
+- Efeitos de clique e movimento sintetizados em memória, com botão de som.
+- Histórico e recordes por dificuldade persistidos em SQLite.
+- O banco `dados/resultados.db` é criado automaticamente. Cada vitória normal é registrada com quantidade de discos, movimentos, mínimo ideal, tempo e data UTC. O tutorial não é registrado. A exclusão do histórico exige dois cliques. Não é necessário instalar SQLite separadamente.
+
+Execute `pip install -r requirements.txt` e `python main.py`.

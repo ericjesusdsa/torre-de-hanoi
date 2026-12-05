@@ -9,7 +9,7 @@ class GameTracker:
         self.reset()
 
     def reset(self):
-        self.iniciado_em = time.time()
+        self.iniciado_em = time.monotonic()
         self.finalizado_em = None
         self.movimentos = 0
 
@@ -18,10 +18,10 @@ class GameTracker:
 
     def finish(self):
         if self.finalizado_em is None:
-            self.finalizado_em = time.time()
+            self.finalizado_em = time.monotonic()
 
     def elapsed_seconds(self):
-        fim = self.finalizado_em or time.time()
+        fim = self.finalizado_em or time.monotonic()
         return int(fim - self.iniciado_em)
 
     def optimal_moves(self):
