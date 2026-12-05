@@ -88,8 +88,6 @@ A tela **Recordes e Partidas** distingue partidas concluídas de partidas em and
 
 A conclusão registra o resultado e remove os salvamentos da partida na mesma transação. O identificador de conclusão impede a retomada de estados antigos e a duplicação de resultados. A opção **Limpar Histórico** solicita confirmação e exclui apenas os resultados concluídos, preservando as partidas em andamento e seus checkpoints. Os identificadores das partidas finalizadas são mantidos para impedir a reativação de salvamentos antigos, mesmo após a limpeza do histórico.
 
-O banco de dados de versões anteriores é atualizado automaticamente. Registros antigos sem nome ou data recebem indicações correspondentes, sem inventar informações. Resultados anteriores à introdução dos modos permanecem armazenados, mas não aparecem nos recordes dos dois modos. Salvamentos de partidas já concluídas são removidos automaticamente na migração. Recomenda-se realizar um backup antes de atualizar o jogo.
-
 O nome do aluno aceita até 40 caracteres. Em atividades escolares, recomenda-se utilizar o primeiro nome ou um apelido.
 
 ## Recursos educacionais e pontuação
