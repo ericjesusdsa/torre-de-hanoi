@@ -110,13 +110,24 @@ O algoritmo que gera a solução ótima possui complexidade de tempo $O(2^n)$. O
 
 ### Sistema de pontuação
 
-Ao concluir uma partida, a pontuação é calculada por:
+A pontuação avalia a eficiência do jogador ao resolver o desafio. Quanto mais próximo ele estiver do número mínimo de movimentos, maior será sua pontuação, até o limite de **1.000 pontos**.
 
-$$
-P = \operatorname{round}\left(\frac{1000 \times (2^n - 1)}{\max(2^n - 1, E)}\right)
-$$
+- Concluir a partida com o número mínimo de movimentos garante 1.000 pontos.
+- Realizar movimentos adicionais reduz a pontuação proporcionalmente.
+- Movimentos refeitos também contam no esforço total.
+- Desfazer movimentos ou restaurar pontos de salvamento não reduz o esforço já acumulado.
+- O tempo de jogo é registrado separadamente e não interfere na pontuação.
 
-Em que `n` representa a quantidade de discos e `E` representa o esforço total, incluindo movimentos válidos refeitos. Desfazer movimentos ou restaurar checkpoints não reduz o esforço acumulado. A pontuação máxima é de 1.000 pontos. O cronômetro contabiliza o tempo de jogo, sem incluir o período no menu ou com o programa fechado.
+Por exemplo, uma partida com três discos exige no mínimo sete movimentos:
+
+| Esforço total | Pontuação |
+| ---: | ---: |
+| 7 movimentos | 1.000 pontos |
+| 8 movimentos | 875 pontos |
+| 10 movimentos | 700 pontos |
+| 14 movimentos | 500 pontos |
+
+A pontuação é arredondada para o inteiro mais próximo. O cronômetro contabiliza apenas o tempo de jogo, sem incluir o período no menu ou com o programa fechado.
 
 ## Tecnologias utilizadas
 
