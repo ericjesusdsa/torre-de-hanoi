@@ -90,7 +90,7 @@ A conclusão registra o resultado e remove os salvamentos da partida na mesma tr
 
 O banco de dados de versões anteriores é atualizado automaticamente. Registros antigos sem nome ou data recebem indicações correspondentes, sem inventar informações. Resultados anteriores à introdução dos modos permanecem armazenados, mas não aparecem nos recordes dos dois modos. Salvamentos de partidas já concluídas são removidos automaticamente na migração. Recomenda-se realizar um backup antes de atualizar o jogo.
 
-**Privacidade:** o nome do aluno aceita até 40 caracteres. Em atividades escolares, recomenda-se utilizar o primeiro nome ou um apelido. O banco de dados não deve ser publicado no GitHub.
+O nome do aluno aceita até 40 caracteres. Em atividades escolares, recomenda-se utilizar o primeiro nome ou um apelido.
 
 ## Recursos educacionais e pontuação
 
